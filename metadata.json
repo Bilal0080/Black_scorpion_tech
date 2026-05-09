@@ -1,0 +1,6 @@
+{
+  "name": "Black Scorpion Tech",
+  "description": "Advanced security dashboard and privacy advisor for device protection and network monitoring.",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": []
+}
